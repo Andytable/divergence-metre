@@ -5,3 +5,4 @@ Nixie tube.
 
 <img width="1763" height="1007" alt="image" src="https://github.com/user-attachments/assets/6cbe1a36-3539-4d44-9f6e-2153be493341" />
 
+<img width="1882" height="986" alt="image" src="https://github.com/user-attachments/assets/0241d5a4-1e2f-457a-8a72-eaaceb483546" />
