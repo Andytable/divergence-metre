@@ -1,5 +1,5 @@
 It is a Nixie tube light that also looks a lot like a divergence meter. It uses eight Nixie tubes to display a randomly generated number. During the random generation process, it will flash random numbers for five seconds until it stops at a 
-certain number. It also has a feature that can show today's date or the current time by pressing one of the buttons that I will implement. The PCB is shown at the bottom. It will have 16 ICs soldered onto it, with every two ICs controlling one 
+certain number. It also has a feature that can show today's date or the current time by pressing one of the buttons that I will implement. The PCB is shown at the bottom. It will have ICs soldered onto it, with every two ICs controlling one 
 Nixie tube.
 <img width="1795" height="1040" alt="image" src="https://github.com/user-attachments/assets/7648e4b6-cc64-41a9-ac49-0a2bd602e714" />
 
