@@ -3,6 +3,7 @@ certain number. It also has a feature that can show today's date or the current 
 Nixie tube.
 <img width="1708" height="1030" alt="Screenshot 2026-12-10 232102" src="https://github.com/user-attachments/assets/74608f63-62de-43c2-9bb0-f0f52944694f" />
 <img width="2110" height="766" alt="Screenshot 2026-12-10 232128" src="https://github.com/user-attachments/assets/306db4af-a382-4446-99f8-d5e15b413316" />
+<img width="2283" height="1183" alt="image" src="https://github.com/user-attachments/assets/ef24663b-6707-41f4-b630-84c29663f97c" />
 
 <img width="1882" height="986" alt="image" src="https://github.com/user-attachments/assets/0241d5a4-1e2f-457a-8a72-eaaceb483546" />
 BOM
